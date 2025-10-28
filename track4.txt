@@ -3,3 +3,5 @@ are
 good
 
 yes added
+
+now it is affed by f3
